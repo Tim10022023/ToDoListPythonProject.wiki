@@ -19,4 +19,32 @@ Am Beispiel der Car Klasse erkennt man, dass der Code strukturiert und gut lesba
         for i in vehicles:
             i.show(target)
 
+Außerdem zeigen die Entwickler, dass sie auch komplexere Methoden mit Winkel/Zahlenkontext durch geschickte Bedingungen und Abfragen lösen und verarbeiten können, auch wenn diese Methode evtl etwas lange ist und man sie vielleicht hätte auslagern können:
+ # find the steps on the current tile
+    def find_steps_on_tile(self):
+        n1 = self.current_tile
+        if len(self.path) > 1:
+            n2 = self.path[0]
+            if self.dir == 0: #N
+                if n1[0] == n2[0]: self.steps_on_tile = [(0,-1)]*8
+                elif n1[0] > n2[0]: self.steps_on_tile = [(0,-1)]*6 + [(-1,0)]*6
+                else: self.steps_on_tile = [(0,-1)]*2+[(1,0)]*2
+            elif self.dir == 90: #E
+                if n1[1] == n2[1]: self.steps_on_tile = [(1,0)]*8
+                elif n1[1] > n2[1]: self.steps_on_tile = [(1,0)]*6+[(0,-1)]*6
+                else: self.steps_on_tile = [(1,0)]*2+[(0,1)]*2
+            elif self.dir == 180: #S
+                if n1[0] == n2[0]: self.steps_on_tile = [(0,1)]*8
+                elif n1[0] < n2[0]: self.steps_on_tile = [(0,1)]*6 + [(1,0)]*6
+                else: self.steps_on_tile = [(0,1)]*2+[(-1,0)]*2
+            else: #W
+                if n1[1] == n2[1]: self.steps_on_tile = [(-1,0)]*8
+                elif n1[1] < n2[1]: self.steps_on_tile = [(-1,0)]*6+[(0,1)]*6
+                else: self.steps_on_tile = [(-1,0)]*2+[(0,-1)]*2
+        else:
+            if self.dir == 0: self.steps_on_tile = [(0,-1)]*8 #N
+            elif self.dir == 90: self.steps_on_tile = [(1,0)]*8 #E
+            elif self.dir == 180: self.steps_on_tile = [(0,1)]*8 #S
+            else: self.steps_on_tile = [(-1,0)]*8 #W
+
 
