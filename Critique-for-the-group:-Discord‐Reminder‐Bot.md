@@ -28,7 +28,7 @@ In diesem Ausschnitt wird deutlich, wie ein neues Mitglied mit einem Witz begrü
 Die Verwendung von `async` und `await` zeigt zudem ein tiefes Verständnis für asynchrone Programmierung in Python, was für die Entwicklung reaktiver Bots entscheidend ist.
 
 Auch die kleinen Kommentare sind sehr nützlich um zu verstehen wie der Code verwendet wird bzw. was dieser genau macht.
-Wie in Zeile 11
+Wie zum Beispiel in in Zeile 11:
 
 ```Python
 #Storing tokens in variables
