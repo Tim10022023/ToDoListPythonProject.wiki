@@ -1,5 +1,4 @@
 
-# Code-Erklärung und Kritik
 
 ## Übersicht
 
