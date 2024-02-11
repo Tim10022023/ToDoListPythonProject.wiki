@@ -47,4 +47,26 @@ Außerdem zeigen die Entwickler, dass sie auch komplexere Methoden mit Winkel/Za
             elif self.dir == 180: self.steps_on_tile = [(0,1)]*8 #S
             else: self.steps_on_tile = [(-1,0)]*8 #W
 
+Sehr überzeugend ist auch ein Blick in die [main.py](https://github.com/QuantumVortex1/Street-Simulation/blob/main/main.py) Datei, in der man auf einem Blick den main game loop findet und dieser sehr schlicht und selbsterklärend gestaltet ist:
+# main loop
+while True:
+    # handle events
+    event_handler.main()
+    
+    # empty the surfaces
+    surf.clear()
+    
+    # set the background of the window
+    screen.fill((234,227,204))
+    
+    # update and blit stuff of the main map and the minimap
+    surf.main.update_map()
+    car.update_all(screen)
+    surf.minimap.update()
+    # blith the other surfaces
+    for s in range(4): screen.blit(surf.all[s].s, surf.all[s].pos)
+    
+    # update window
+    pygame.display.flip()
+
 
