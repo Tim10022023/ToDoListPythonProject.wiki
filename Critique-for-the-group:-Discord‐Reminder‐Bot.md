@@ -1,8 +1,4 @@
 
-
-## Übersicht
-
-Der bereitgestellte Code 
 # Kritik zum Discord Bot Projekt
 
 [Link zum Projekt](https://github.com/D4C4N/Discord-Reminder-Bot).
