@@ -37,7 +37,7 @@ def get_location_info(location):
  Projektmanagement und die kollaborative Entwicklung wurden durch die Verwendung von Git und GitHub ermöglicht. Jedes Teammitglied hat durch Commits beigetragen, wie im Repository-Verlauf ersichtlich ist.
 
 **Beispiel aus Commit-Verlauf:**
-![alt text](https://imgur.com/a/rIw9T8H)
+[Imgur](https://i.imgur.com/ZOewc6i.png)
 
 ### Sie kennen verschiedene Datenstrukturen und können diese exemplarisch anwenden. (10)
 Ein weiterer Abschnitt ist die Verwendung von Listen und Dictionaries zur Speicherung und Verarbeitung von Wettervorhersagedaten in der `get_weather_forecast` Funktion. Dies zeigt das Verständnis und Anwendung komplexer Datenstrukturen.
